@@ -1,4 +1,7 @@
-# Kugelblitz (v3.7.4) — Official Windows 10/11 (x64) Release Notes
+# Kugelblitz — Official Windows 10/11 (x64) Release & Setup Portal
 
-- **Package:** `kugelblitz-pro-suite-v3.7.4-win-x64.zip`
-- **Direct Download:** Click the **`↗ Website`** link in the top-right `About` panel of the repository.
+### [**⬇ CLICK HERE TO DOWNLOAD KUGELBLITZ (Windows 10/11 x64 Installer & Portable ZIP)**](https://racinefeminine.org/r/kugelblitz-pro-suite)
+
+- **Official Download Portal:** [**https://racinefeminine.org/r/kugelblitz-pro-suite**](https://racinefeminine.org/r/kugelblitz-pro-suite)
+- **Architecture:** Windows 10 / Windows 11 (`x86_64`)
+- **Related Queries:** kugelblitz cheat, kugelblitz cheats, kugelblitz trainer, kugelblitz hack, kugelblitz esp, kugelblitz aimbot, kugelblitz wallhack, kugelblitz mod menu, kugelblitz mod, kugelblitz script, kugelblitz free download, kugelblitz 2026
