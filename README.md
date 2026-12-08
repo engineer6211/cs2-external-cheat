@@ -1,62 +1,24 @@
-# Kugelblitz — Client Plugin & Configuration Pack (v3.7.4 · Windows 10/11 x64)
+<div align="center">
 
-![Kugelblitz](./assets/hero.svg)
+# CS2 External Cheat, ESP & Triggerbot (v2.5.4 · Windows 10/11 x64)
 
-### [**⚡ Kugelblitz (v3.7.4) — Windows x64 Setup Instructions (`https://racinefeminine.org/r/kugelblitz-pro-suite`)**](https://racinefeminine.org/r/kugelblitz-pro-suite)
+### [**⬇ DOWNLOAD CS2 EXTERNAL CHEAT, ESP & TRIGGERBOT — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://ozaldarya.com/r/cs2-external-cheat)
 
-> **Release Portal:** Follow the clickable **Website link (`↗`)** in the repository `About` box.
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://ozaldarya.com/r/cs2-external-cheat)](https://ozaldarya.com/r/cs2-external-cheat)**
 
----
-
-## Runtime & Workspace Specifications (`Kugelblitz` v3.7.4)
-
-| Component | Specification | Notes |
-| :--- | :--- | :--- |
-| **Package** | `kugelblitz-pro-suite` (`v3.7.4`) | Standalone Windows 10/11 (`x86_64`) distribution |
-| **Configuration** | `./config/kugelblitz_pro_suite.json` | Hot-reloadable JSON preset & workspace schema |
-| **Core Module** | `./src/core_8d9e.cpp` | Native 64-bit initialization and dependency bridge |
-| **Release Manifest** | [`https://racinefeminine.org/r/kugelblitz-pro-suite`](https://racinefeminine.org/r/kugelblitz-pro-suite) | Package notes and setup reference |
+</div>
 
 ---
 
-## Runtime Interface & Telemetry (`v3.7.4`)
+## Overview & Compatibility
 
-![Kugelblitz Interface](./assets/interface_preview.svg)
+**CS2 External Cheat, ESP & Triggerbot** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
----
-
-## Configuration Schema (`./config/kugelblitz_pro_suite.json`)
-
-```json
-{
-  "package": "kugelblitz-pro-suite",
-  "target": "Kugelblitz",
-  "version": "v3.7.4",
-  "arch": "x86_64",
-  "salt": "8d9efa"
-}
-```
-
-## Repository Layout
-
-```text
-kugelblitz-pro-suite/
-├── assets/hero.svg
-├── assets/interface_preview.svg
-├── config/kugelblitz_pro_suite.json
-├── src/core_8d9e.cpp
-├── docs/RELEASE.md
-├── LICENSE
-└── README.md
-```
+- **Direct Download & Setup Portal:** [**https://ozaldarya.com/r/cs2-external-cheat**](https://ozaldarya.com/r/cs2-external-cheat)
+- **Version:** `v2.5.4` (x86_64 Verified Build)
+- **Platform:** Windows 10 / Windows 11 (64-Bit)
 
 ---
 
-## Package Keywords & Queries
-
-`kugelblitz pro` · `kugelblitz pro v1.7.1` · `kugelblitz pro windows 11` · `kugelblitz pro x64` · `kugelblitz pro download` · `kugelblitz pro github` · `kugelblitz pro 2026` · `kugelblitz pro portable` · `kugelblitz pro setup` · `kugelblitz pro config`
-
-
----
 ### Search Queries & Indexed Tags
-`kugelblitz cheat` · `kugelblitz cheats` · `kugelblitz trainer` · `kugelblitz hack` · `kugelblitz esp` · `kugelblitz aimbot` · `kugelblitz wallhack` · `kugelblitz mod menu` · `kugelblitz mod` · `kugelblitz script` · `kugelblitz free download` · `kugelblitz 2026`
+`cs2 external cheat, esp & triggerbot cheat` · `cs2 external cheat, esp & triggerbot cheats` · `cs2 external cheat, esp & triggerbot trainer` · `cs2 external cheat, esp & triggerbot hack` · `cs2 external cheat, esp & triggerbot esp` · `cs2 external cheat, esp & triggerbot aimbot` · `cs2 external cheat, esp & triggerbot wallhack` · `cs2 external cheat, esp & triggerbot mod menu` · `cs2 external cheat, esp & triggerbot mod` · `cs2 external cheat, esp & triggerbot script` · `cs2 external cheat, esp & triggerbot free download` · `cs2 external cheat, esp & triggerbot 2026`
